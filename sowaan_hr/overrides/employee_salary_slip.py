@@ -29,7 +29,6 @@ class EmployeeSalarySlip(SalarySlip):
             end_date,
             parentfield="deductions",
             salary_component=tax_component,
-            variable_based_on_taxable_salary=1,
         ))
 
         tax_deducted_till_date = flt(self.get_opening_for("tax_deducted_till_date", start_date, end_date))
